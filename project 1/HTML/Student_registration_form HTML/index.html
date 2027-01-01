@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>
+        <em>This form is for SE computer department students . All are requested to fill 
+        all details asked in form all are mandatary information so student must fill correctly. 
+        </em>
+    </p>
+    <form action="/submit" method="post">
+        <label for="name"><em>Name:</em></label>
+        <input type="text"
+               id="name"
+               name="name"
+               required>
+        <br><br>
+        <label for="email"><em>Email:</em></label>
+        <input type="email" 
+               id="email"
+               name="email"
+               required>
+        <br><br>
+        <label for="password"><em>Password:</em></label>
+        <input type="password"
+               id="password"
+               name="password"
+               required>
+        <br><br>
+        <label for="gender"><em>Gender:</em></label>
+        <input type="gender"
+               id="gender"
+               name="gender"
+               required>
+        <br><br>
+        <label for="course"><em>Course:</em></label>
+        <input type="course"
+               id="course"
+               name="couse"
+               required>
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

@@ -1,0 +1,75 @@
+.head{
+    text-align: center;
+    background-color: rgb(199, 145, 250);
+    padding: 30px;
+    width: 400px;
+    height: 650px;
+    border-radius: 10px;
+    margin: 50px auto;
+}
+.form{
+    border: 1cap;
+}
+.name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.fname{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.gmail{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.no{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.password{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.gender{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}
+.address{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 12px;
+    border: 1px solid black;
+    margin: 20px;
+}

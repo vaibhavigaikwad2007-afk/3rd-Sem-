@@ -1,0 +1,25 @@
+.body{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 500px;
+    margin-right: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: aquamarine;
+    height: 625px;
+    width: 500px;
+}
+.image{
+    width: 500px;
+    position: relative;
+    top: -90px;
+}
+.sneakers{
+    position: relative;
+    top: -100px;
+    border: 1px solid grey;
+    border-radius: 1ch;
+}
+body{
+    background-color: rgb(220, 154, 39);
+}
